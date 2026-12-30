@@ -1,0 +1,24 @@
+# Secret keys
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Vector databases (rebuilt by running ingestion)
+db/
+dbv1/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor and system files
+.vscode/
+Thumbs.db
+.DS_Store
